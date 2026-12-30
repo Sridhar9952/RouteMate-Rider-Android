@@ -1,0 +1,10 @@
+{
+  "name": "RouteMate Rider – Delivery Work Logbook",
+  "short_name": "RouteMate Rider",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2f4fa",
+  "theme_color": "#6737c8",
+  "description": "RouteMate Rider delivery work logbook"
+}
